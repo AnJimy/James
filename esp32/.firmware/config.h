@@ -44,7 +44,9 @@
 // ── Build identity ────────────────────────────────────────────────────────────
 // Board name for the boot banner and the dashboard — same wording as the board
 // table in esp32/README.md. One entry per BOARD_* flag in platformio.ini.
-#if defined(BOARD_LILYGO_T2CAN_FD)
+#if defined(BOARD_S3_N16R8_DUAL)
+  #define BOARD_NAME "ESP32-S3 N16R8 dual CAN"
+#elif defined(BOARD_LILYGO_T2CAN_FD)
   #define BOARD_NAME "LilyGO T-2CAN FD"
 #elif defined(BOARD_LILYGO_T2CAN)
   #define BOARD_NAME "LilyGO T-2CAN"

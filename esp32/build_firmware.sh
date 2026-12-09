@@ -41,6 +41,7 @@ Available envs in this project:
   esp32-mcp2515
   esp32-lilygo
   ttgo-tdisplay
+  s3-n16r8-dualcan
 EOF
 }
 
@@ -90,6 +91,14 @@ case "$ENV_NAME" in
         FLASH_FREQ="40m"
         FLASH_MODE="dio"
         BAUD="1500000"
+        ;;
+    s3-n16r8-dualcan)
+        CHIP="esp32s3"
+        BOOT_OFFSET="0x0000"
+        FLASH_SIZE="16MB"
+        FLASH_FREQ="80m"
+        FLASH_MODE="qio"
+        BAUD="921600"
         ;;
     *)
         echo "Unsupported env: $ENV_NAME" >&2

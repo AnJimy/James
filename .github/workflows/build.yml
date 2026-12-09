@@ -67,6 +67,7 @@ jobs:
           - esp32-lilygo
           - lilygo-t2can
           - lilygo-t2can-fd
+          - s3-n16r8-dualcan
           - ttgo-tdisplay
           - waveshare-s3-can
     steps:
